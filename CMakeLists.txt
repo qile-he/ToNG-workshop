@@ -23,6 +23,7 @@ target_compile_features(fastops PRIVATE cxx_std_17)
 target_compile_definitions(fastops
     PRIVATE
         FASTOPS_API_VERSION=1
+        FASTOPS_ENABLE_DIAGNOSTICS=1
 )
 
 target_compile_options(fastops
